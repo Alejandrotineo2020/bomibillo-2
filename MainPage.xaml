@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="alejandrotineo.MainPage"
+             BackgroundColor="White"
+             Title="EDESUR">
+             
+
+    <VerticalStackLayout Padding="30" Spacing="30" VerticalOptions="Center">
+
+        <Label Text="Controla la luz"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               TextColor="Black"/>
+
+        <Label Text=" (la factura de la luz llega carita)"
+               FontSize="10"
+               TextColor="Black"
+               HorizontalTextAlignment="Center"/>
+
+
+        <Frame x:Name="frameBombillo"
+               CornerRadius="20"
+               HeightRequest="350"
+               WidthRequest="300"
+               HasShadow="True"
+               BackgroundColor="White"
+               BorderColor="Transparent"
+               HorizontalOptions="Center">
+
+            <Image x:Name="bombilloImage"
+                   Source="apagado.png"
+                   Aspect="AspectFit"
+                   Margin="20"/>
+
+        </Frame>
+
+        <Button x:Name="btnAccion"
+                Text="ENCENDER"
+                BackgroundColor="Green"
+                TextColor="White"
+                HeightRequest="60"
+                FontSize="18"
+                CornerRadius="30"
+                Clicked="OnBotonClicked_Switch"/>
+
+    </VerticalStackLayout>
+
+
+
+
+</ContentPage>
